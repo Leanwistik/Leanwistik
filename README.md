@@ -12,6 +12,7 @@ Open to everyone. Download the ZIP and add it to Claude as a skill.
 
 | Repository | What it does | Who it is for |
 |---|---|---|
+| [lwk-second-pass](https://github.com/Leanwistik/lwk-second-pass) | Second Pass: checks any AI-made worksheet, reading text, dialogue, quiz or answer key before students see it. Seven checks, a score out of 100, the lines to fix, a checked answer key and a corrected version | Language teachers |
 | [efl-literacy-lesson-designer](https://github.com/Leanwistik/efl-literacy-lesson-designer) | Plans EFL/ESL lessons and materials around reading, writing, talk and vocabulary | English language teachers |
 
 ### Private
