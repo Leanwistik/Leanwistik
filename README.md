@@ -6,9 +6,23 @@ Leanwistik is run by a language educator based in Switzerland with more than 10 
 
 ## What you will find here
 
+### Public
+
+Open to everyone. Download the ZIP and add it to Claude as a skill.
+
 | Repository | What it does | Who it is for |
 |---|---|---|
 | [efl-literacy-lesson-designer](https://github.com/Leanwistik/efl-literacy-lesson-designer) | Plans EFL/ESL lessons and materials around reading, writing, talk and vocabulary | English language teachers |
+
+### Private
+
+Built and in use, not published yet. Listed so you can see what is coming.
+
+| Repository | What it does | Who it is for |
+|---|---|---|
+| substack-gap-audit-skill | Audits any Substack from its link: gap score across eight areas, quoted findings, the number one fix and a rewrite pack | Newsletter writers |
+| lesson-design-studio | Designs, upgrades and adapts lessons for any subject and age | Teachers |
+| language-lesson-design-studio | Designs, upgrades and adapts foreign and second-language lessons at any CEFR level | Language teachers |
 
 ## Leanwistik Brief
 
