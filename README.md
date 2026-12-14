@@ -12,7 +12,6 @@ Open to everyone. Download the ZIP and add it to Claude as a skill.
 
 | Repository | What it does | Who it is for |
 |---|---|---|
-| [efl-literacy-lesson-designer](https://github.com/Leanwistik/efl-literacy-lesson-designer) | Plans EFL/ESL lessons and materials around reading, writing, talk and vocabulary | English language teachers |
 | [lwk-second-pass](https://github.com/Leanwistik/lwk-second-pass) | Checks AI-made language-teaching resources before students see them: 7 checks, a score out of 100 and a corrected version | Language teachers |
 
 ### Private
@@ -21,6 +20,7 @@ Built and in use, not published yet. Listed so you can see what is coming.
 
 | Repository | What it does | Who it is for |
 |---|---|---|
+| efl-literacy-lesson-designer | Plans EFL/ESL lessons and materials around reading, writing, talk and vocabulary | English language teachers |
 | substack-gap-audit-skill | Audits any Substack from its link: gap score across eight areas, quoted findings, the number one fix and a rewrite pack | Newsletter writers |
 | lesson-design-studio | Designs, upgrades and adapts lessons for any subject and age | Teachers |
 | language-lesson-design-studio | Designs, upgrades and adapts foreign and second-language lessons at any CEFR level | Language teachers |
